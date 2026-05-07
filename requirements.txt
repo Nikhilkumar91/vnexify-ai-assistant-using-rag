@@ -1,0 +1,11 @@
+flask
+flask-cors
+langchain
+langchain-community
+langchain-chroma
+langchainhub
+chromadb
+sentence-transformers
+google-generativeai
+beautifulsoup4
+lxml
